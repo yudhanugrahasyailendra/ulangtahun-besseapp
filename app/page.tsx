@@ -50,7 +50,7 @@ export default function Home() {
 
           <p className="text-md text-slate-700">
             Terima kasih atas semua yang telah dilakukan, semoga hari-hari ta' penuh dengan kebahagiaan dan kesenangan.
-            Sekian dan terima gaji See 🎉
+            Sekian dan terima gaji 🙏🏻
             <br />
             Karya ini dipersembahkan oleh Programmer abal-abal 🙏🏻 
           </p>
