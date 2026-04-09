@@ -52,6 +52,7 @@ export default function Home() {
             Terima kasih atas semua yang telah dilakukan, semoga hari-hari ta' penuh dengan kebahagiaan dan kesenangan.
             Sekian dan terima gaji 🙏🏻
             <br />
+            <br />
             Karya ini dipersembahkan oleh Programmer abal-abal 🙏🏻 
           </p>
 
